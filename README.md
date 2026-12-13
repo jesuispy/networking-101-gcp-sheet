@@ -39,7 +39,7 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
 * **Point of presence (PoP)**: A connection point from the internet to Google’s network. [<sup>:link:</sup>](https://cloud.google.com/vpc/docs/edge-locations) 
 * **On-premise**: Data center belonging to an enterprise. 
 * **Local Area Network (LAN)**: This is a network that shares same communication lines in a distinct geographic area.
-* **Wide Area Network (LAN)**: A collection of connected LANs across a large geographic area.
+* **Wide Area Network (WAN)**: A collection of connected LANs across a large geographic area.
 * **Cross-Cloud Network**: A Google design concept that allows secure any-to-any communication (On-prem, Cloud, distributed apps, global frontends) [<sup>:link:</sup>](https://cloud.google.com/architecture/ccn-distributed-apps-design) 
 * **Cloud WAN**: A Google service allowing you to build your secure WAN network over Google’s Global backbone[<sup>:link:</sup>](https://services.google.com/fh/files/misc/cross_cloud_network_solution_deep_dive.pdf) 
 * **Protective Reroute**: A transport technique for shortening user-visible outages that complements routing repair [<sup>:link:</sup>](https://dl.acm.org/doi/pdf/10.1145/3603269.3604867) 
@@ -51,13 +51,13 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
 * **Virtual Private Cloud (VPC)**: A VPC is a Logical representation of an on-prem network. This is a global construct in GCP. [<sup>:link:</sup>](https://cloud.google.com/vpc/docs/vpc) 
 * **VPC modes**: These are two modes auto mode and custom mode, available in GCP. [<sup>:link:</sup> Auto mode](https://cloud.google.com/vpc/docs/vpc#subnet-ranges) [<sup>:link:</sup> Custom mode](https://cloud.google.com/vpc/docs/vpc#subnet-ranges)
 * **VPC subnets**: These are regional and assigned to an IP address range. [<sup>:link:</sup>](https://cloud.google.com/vpc/docs/subnets) 
-* **IP address**: A unique address used to identity host on network. Made up of network and host portions. [<sup>:link:</sup>](https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html#anc5) 
+* **IP address**: A unique address used to identify hosts on a network. Made up of network and host portions. [<sup>:link:</sup>](https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html#anc5) 
 * **Subnet mask**: This segments and IP address into network and host portions.  [<sup>:link:</sup>](https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html#anc13) 
-* **IPV4**: This is a 32 bit, 4 octet address. Written in binary or dotted decimal format. E.g. 192.168.10.20 or 11000000.10101000.00001010.00010100
-* **IPV6**: This is a 128 bit, hexadecimal address. 2001:DB8:7654:3210:FEDC:BA98:764:3203
+* **IPv4**: This is a 32-bit, 4-octet address. Written in binary or dotted decimal format. E.g. 192.168.10.20 or 11000000.10101000.00001010.00010100
+* **IPv6**: This is a 128-bit hexadecimal address. 2001:DB8:7654:3210:FEDC:BA98:764:3203
 * **Private IP (RFC1918)**: A special range that can be used internally by anyone. These are non internet routable. [<sup>:link:</sup>](https://datatracker.ietf.org/doc/html/rfc1918) 
 * **Public IP**: IP address that is routable on the internet  
-* **DHCP**: Dynamic Host Control protocol. A method to automatically assign an IP address to a client. [<sup>:link:</sup>](https://wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) 
+* **DHCP**: Dynamic Host Configuration Protocol. A method to automatically assign an IP address to a client. [<sup>:link:</sup>](https://wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) 
 * **Static IP**: An IP that does not change after being assigned. 
 * **Ephemeral IP**: Temporary IP that is not reserved/static.  
 * **Bring Your Own IP (BYOIP)**: Use external IP addresses that you own in Google Cloud  [<sup>:link:</sup>](https://cloud.google.com/vpc/docs/using-bring-your-own-ip)
@@ -75,7 +75,7 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
 * **Session layer (layer 5)**: Creates, tracks, ends the sessions between different systems. 
 * **Transport layer (layer 4)**: Handles message delivery using connection and connectionless protocols. Protocol examples TCP, UDP.  
 * **Network layer (layer 3)**: Focuses on subnets, route path selection. Protocols examples IP, ICMP,. Router work here.
-* **Data layer (layer 2)**: Focuses of transferring data frames over physical layer. Protocol, ARP, PPP, VLANS. Switches work here.
+* **Data Link layer (layer 2)**: Focuses on transferring data frames over the physical layer. Protocols include ARP, PPP, and VLANs. Switches work here.
 * **Physical layer (layer 1)**: Transmission of raw bits over physical mediums. Examples network cables, wireless. 
 ***
 * **What is the internet model**: A 4 layer model conceptual model of the TCP/IP  stack.   
@@ -96,7 +96,7 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
   
 * **Transmission Control Protocol (TCP)**: This is a connection oriented protocol that handles reliability, flow and congestion control of packets. It establishes a connection before sending a packet. [<sup>:link:</sup>](https://datatracker.ietf.org/doc/html/rfc793) 
 * **Transmission Control Block**: Contains all the information about the connection and implements the sliding window.
-* **Sliding window**: Determines the amount of bytes that one system can send to the other. Once these byes are received by the receiver, the sender sends another set of bytes is sent until all data is sent.
+* **Sliding window**: Determines the amount of bytes that one system can send to the other. Once these bytes are received by the receiver, the sender sends another set of bytes until all data is sent.
 * **Three-way handshake**: This is the sequence to form a TCP connection. It involve the SYN, SYN/ACK, ACK flag exchange between client/server. 
 * **Flag**: These indicate the state of the connection. 
 * **SYN**: The SYN or synchronize flag is sent to start the TCP connection process.
@@ -120,7 +120,7 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
 
 ### 🗺️ ARP, RARP, DNS & NAT
   
-* **Domain Name Service (DNS)**: Resolves names to IP addresses.
+* **Domain Name System (DNS)**: Resolves names to IP addresses.
 * **Cloud DNS**: Google Cloud managed DNS offering. [<sup>:link:</sup>](https://cloud.google.com/dns/docs/overview/) 
 * **Internal DNS**: Used internally within a private network. 
 * **DNS Security Extensions (DNSSEC)**: Uses digital signature to secure DNS information. [<sup>:link:</sup>](https://cloud.google.com/dns/docs/dnssec)  
@@ -139,7 +139,7 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
 * **Cloud Router**: Google Cloud router that allows you to dynamically exchange routes between your VPC and on-prem using BGP. [<sup>:link:</sup>](https://cloud.google.com/network-connectivity/docs/router/concepts/overview)  
 * **Routing table**: A repository of all the routing information within a network. 
 * **Routing modes**: These are [static](https://en.wikipedia.org/wiki/Static_routing) or [dynamic](https://en.wikipedia.org/wiki/Dynamic_routing). 
-* **Static routing**: These routes  are fixed an don’t update. They usually have to be manually adjusted.
+* **Static routing**: These routes are fixed and don’t update. They usually have to be manually adjusted.
 * **Dynamic routing**: These routes update  to reflect current state. 
 * **Route summarization**: Used to reduce the number of route advertised to neighbours. See example. [<sup>:link:</sup>](https://www.ciscopress.com/articles/article.asp?p=2995352)  
 * **next-hop**: The address of the next router in the transit route of a packet. 
@@ -162,7 +162,7 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
 * **NCCL**: Optimizes communication routines across multiple GPUs and nodes. [<sup>:link:</sup>](https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/overview.html#:~:text=The%20NVIDIA%20Collective%20Communications%20Library,be%20easily%20integrated%20into%20applications.)
 * **NVLink**: NVIDIA NVLink is a high-speed GPU interconnect for significantly faster multi-GPU data and control code transfers than traditional PCIe.  [<sup>:link:</sup>](https://blogs.nvidia.com/blog/what-is-nvidia-nvlink/#:~:text=So%2C%20What%20Is%20NVLink?,just%201.3%20picojoules%20per%20bit.)
 * **Tensor Processing Unit (TPU)**: Google's custom chip; uses high-speed networks for AI/ML workloads. [<sup>:link:</sup>](https://cloud.google.com/tpu/docs/system-architecture-tpu-vm)
-* **Graphic Processing Unit (GPU)**: Specialized processor for graphics rendering and intensive parallel computations. [<sup>:link:</sup>](https://cloud.google.com/discover/gpu-for-ai?hl=en)
+* **Graphics Processing Unit (GPU)**: Specialized processor for graphics rendering and intensive parallel computations. [<sup>:link:</sup>](https://cloud.google.com/discover/gpu-for-ai?hl=en)
 * **Lossless**: Network designed to prevent packet loss using flow control. 
 * **Data Center Quantized Congestion Notification(DCQCN)**: DCQCN is a data center algorithm using quantized signals for fast congestion control and sender adjustment. [<sup>:link:</sup>](https://www.juniper.net/documentation/us/en/software/junos/traffic-mgmt-qfx/topics/topic-map/cos-qfx-series-DCQCN.html)
 * **ECN**: Network signal of congestion without dropping packets.  
@@ -175,14 +175,14 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
 * **Optical switch circuit**: Maps optical input to output ports to form a connection. 
 * **Wave division multiplexing**: WDM technology allows you to combine multiple optical signal onto a single optical fiber. 
 * **Clos topology**: A non blocking, multistage switching network, used in  data center switching fabrics. 
-* **Merchant switch silicon**: Chip made by 3Ps that are sold to any consumers to design a product based on it. 
+* **Merchant switch silicon**: Chips made by third-party vendors that are sold to customers for use in their network products.
 * **Data Center fabric**: This is a Data Center design comprised of leaf and spine switches that allows low latency and scalable data center operations.  
 * **Top of Rack switches**: These switch are placed in the same rack as other equipment to connect all equipment in the rack and to connect to other TOR switches in the Data Center. 
 * **OpenFlow**: OpenFlow is a communications protocol that allows network controllers to directly program the network forwarding plane.  
 * **Leaf and Spine**: A two layer full mesh topology. Has leaf switches and spine switches. 
 * **East West traffic**: Communication traffic flow between devices in a data center. 
 * **North South traffic**: In and out communication traffic flow between data center and outside networks.  
-* **Colocation**: 3P Data Center facilities where multiple tenants can house their data center equipment.  
+* **Colocation**: Third-party data center facilities where multiple tenants can house their data center equipment.
 
 ### 🔌 Connectivity and Hybrid connectivity
   
@@ -204,7 +204,7 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
   
 * **Firewalls**: Allow, deny & filter traffic based on rules. Affect ingress and egress traffic.
 * **Firewall rules**: Criteria used to deny, allow access in GCP e.g. IP, source, tag, service account. [<sup>:link:</sup>](https://cloud.google.com/vpc/docs/firewalls)  
-* **Cloud NGFW**: s a fully distributed firewall service with advanced protection capabilities. [<sup>:link:</sup>](https://cloud.google.com/firewall/docs/about-firewalls) 
+* **Cloud NGFW**: A fully distributed firewall service with advanced protection capabilities. [<sup>:link:</sup>](https://cloud.google.com/firewall/docs/about-firewalls) 
 * **Distributed denial of service (DDoS)**: This is a type of attack that affect availability of service by overloading the systems. [<sup>:link:</sup>](https://en.wikipedia.org/wiki/Denial-of-service_attack) 
 * **Cloud Armor**: Google Cloud service that provides filtering at OSI layer 7 to 4.  [<sup>:link:</sup>](https://cloud.google.com/armor)
 * **VPC Service Controls**: Google Cloud service that allows you the ability to create  perimeters that protect resources and data.  [<sup>:link:</sup>](https://cloud.google.com/vpc-service-controls/docs/overview?hl=en)
@@ -227,7 +227,7 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
 * **GKE Inference Gateway**: GKE Inference Gateway is an extension to the GKE Gateway that provides optimized routing and load balancing for serving generative Artificial Intelligence (AI) workloads. [<sup>:link:</sup>](https://cloud.google.com/kubernetes-engine/docs/concepts/about-gke-inference-gateway#overview)
 * **Content Delivery Network (CDN)**: Caches content at a distribution endpoint closest to customer.  
 * **Cloud CDN**: Google Cloud's standard web acceleration CDN offering.  [<sup>:link:</sup>](https://cloud.google.com/cdn/docs/overview)
-* **Media CDN**: Google Cloud's media delivery solution. Can handle high throughput media like streaming..  [<sup>:link:</sup>](https://cloud.google.com/media-cdn/docs/overview)
+* **Media CDN**: Google Cloud's media delivery solution. Can handle high-throughput media such as streaming. [<sup>:link:</sup>](https://cloud.google.com/media-cdn/docs/overview)
 
 
 ### 🛠️ Troubleshooting & Monitoring
@@ -239,7 +239,7 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
 * **ipconfig or ifconfig**: Show the IP address, subnet and gateway information of a system.
 * **netstat**: Displays active network connections, listening ports, Ethernet statistics, the IP routing table, IPv4 and IPv6 statistics.  
 * **My Traceroute (MTR)**: An  application that combines the functions of the traceroute and ping programs in one network diagnostic tool. [<sup>:link:</sup>](https://en.wikipedia.org/wiki/MTR_(software))
-* **tcpdump k**: [tcpdump](https://www.tcpdump.org/) is a powerful command-line low level packet capture and analyzer tool. 
+* **tcpdump**: [tcpdump](https://www.tcpdump.org/) is a powerful command-line, low-level packet capture and analysis tool.
 * **Wireshark**: [Wireshark](https://www.wireshark.org/docs/) is the widely-used visual network protocol analyzer.
 * **lsof**: LiSt Open Files [lsof](https://lsof.readthedocs.io/en/latest/) is a powerful utility used in Unix-like systems to identify and display information about files that are currently opened by processes.
 * **Flow logs**: This GCP service tells you about the traffic flow in your VPC.  [<sup>:link:</sup>](https://cloud.google.com/vpc/docs/flow-logs)
@@ -259,7 +259,7 @@ Connect with me on <a href="https://www.linkedin.com/in/ammettwilliams/"><img sr
 - 5 - If #4 has no info, query is sent to Service Provider (SP) DNS
 - 6 - If SP has no info, query sent to Root level DNS
 - 7 - Root level returns the Top level DNS
-- 8 - Top level DNs returns the Authoritative DNS who has the record  
+- 8 - Top level DNS returns the Authoritative DNS, which has the record  
 - 9 - Authoritative DNS returns a DNS response with the IP address and DNS TTL information  
 - 10 - The system now has the IP address and initiates a TCP connection to the server
 - 11 - TCP three-way handshake takes place, TLS Secure authentication process takes place and secure connection is setup.  
