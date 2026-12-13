@@ -8,10 +8,10 @@ By the Developer Relations Engineer Ammett Williams of the Google Developer Rela
 
 <img border="0" valign="middle" src="img/net101v2.gif"/>  
 
-## Download current [pdf](pdf/) version : 
+## Download [PDF](network101gcpv2.pdf) version:
 
-[**Get PDF**](pdf/network101gcp.pdf)  
-Active links are in the pdf document.
+[**Get PDF**](network101gcpv2.pdf)  
+Active links are in the PDF document.
 
 ## More about Google Cloud services 
 
@@ -44,13 +44,11 @@ Connect with me on [**LinkedIn**](https://www.linkedin.com/in/ammett/)
 * **Virtual Private Cloud (VPC)**: A VPC is a Logical representation of an on-prem network. This is a global construct in GCP. [<sup>:link:</sup>](https://cloud.google.com/vpc/docs/vpc) 
 * **VPC modes**: These are two modes auto mode and custom mode, available in GCP. [<sup>:link:</sup> Auto mode](https://cloud.google.com/vpc/docs/vpc#subnet-ranges) [<sup>:link:</sup> Custom mode](https://cloud.google.com/vpc/docs/vpc#subnet-ranges)
 * **VPC subnets**: These are regional and assigned to an IP address range. [<sup>:link:</sup>](https://cloud.google.com/vpc/docs/subnets) 
-* **IP address**: A unique address used to identity host on network. Made up of network and host portions. [<sup>:link:</sup>](https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html#anc5) 
-* **Subnet mask**: This segments and IP address into network and host portions.  [<sup>:link:</sup>](https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html#anc13) 
-* **IPV4**: This is a 32 bit, 4 octet address. Written in binary or dotted decimal format. E.g. 192.168.10.20 or 11000000.10101000.00001010.00010100
-* **IPV6**: This is a 128 bit, hexadecimal address. 2001:DB8:7654:3210:FEDC:BA98:764:3203
-* **Private IP (RFC1918)**: A special range that can be used internally by anyone. These are non internet routable. [<sup>:link:</sup>](https://datatracker.ietf.org/doc/html/rfc1918) 
-* **Public IP**: IP address that is routable on the internet  
-* **DHCP**: Dynamic Host Control protocol. A method to automatically assign an IP address to a client. [<sup>:link:</sup>](https://wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) 
+* **IP address**: A unique address used to identify hosts on a network. Made up of network and host portions. [<sup>:link:</sup>](https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html#anc5) 
+* **Subnet mask**: This segments an IP address into network and host portions.  [<sup>:link:</sup>](https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html#anc13) 
+* **IPv4**: This is a 32-bit, 4-octet address. Written in binary or dotted decimal format. E.g. 192.168.10.20 or 11000000.10101000.00001010.00010100
+* **IPv6**: This is a 128-bit hexadecimal address. 2001:DB8:7654:3210:FEDC:BA98:764:3203
+* **DHCP**: Dynamic Host Configuration Protocol. A method to automatically assign an IP address to a client. [<sup>:link:</sup>](https://wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) 
 * **Static IP**: An IP that does not change after being assigned. 
 * **Ephemeral IP**: Temporary IP that is not reserved/static.  
 * **Bring Your Own IP (BYOIP)**: Use external IP addresses that you own in Google Cloud  [<sup>:link:</sup>](https://cloud.google.com/vpc/docs/using-bring-your-own-ip)
@@ -68,7 +66,7 @@ Connect with me on [**LinkedIn**](https://www.linkedin.com/in/ammett/)
 * **Session layer (layer 5)**: Creates, tracks, ends the sessions between different systems. 
 * **Transport layer (layer 4)**: Handles message delivery using connection and connectionless protocols. Protocol examples TCP, UDP.  
 * **Network layer (layer 3)**: Focuses on subnets, route path selection. Protocols examples IP, ICMP,. Router work here.
-* **Data layer (layer 2)**: Focuses of transferring data frames over physical layer. Protocol, ARP, PPP, VLANS. Switches work here.
+* **Data Link layer (layer 2)**: Focuses on transferring data frames over the physical layer. Protocols include ARP, PPP, and VLANs. Switches work here.
 * **Physical layer (layer 1)**: Transmission of raw bits over physical mediums. Examples network cables, wireless 
 ----
 * **What is the internet model**: A 4 layer model conceptual model of the TCP/IP  stack.   
@@ -81,7 +79,7 @@ Connect with me on [**LinkedIn**](https://www.linkedin.com/in/ammett/)
   
 * **Transmission Control Protocol (TCP)**: This is a connection oriented protocol that handles reliability, flow and congestion control of packets. It establishes a connection before sending a packet. [<sup>:link:</sup>](https://datatracker.ietf.org/doc/html/rfc793) 
 * **Transmission Control Block**: Contains all the information about the connection and implements the sliding window.
-* **Sliding window**: Determines the amount of bytes that one system can send to the other. Once these byes are received by the receiver, the sender sends another set of bytes is sent until all data is sent.
+* **Sliding window**: Determines the amount of bytes that one system can send to the other. Once these bytes are received by the receiver, the sender sends another set of bytes until all data is sent.
 * **Three-way handshake**: This is the sequence to form a TCP connection. It involve the SYN, SYN/ACK, ACK flag exchange between client/server. 
 * **Flag**: These indicate the state of the connection. 
 * **SYN**: The SYN or synchronize flag is sent to start the TCP connection process.
@@ -103,7 +101,7 @@ Connect with me on [**LinkedIn**](https://www.linkedin.com/in/ammett/)
 
 ### ARP, RARP, DNS & NAT
   
-* **Domain Name Service (DNS)**: Resolves names to IP addresses.
+* **Domain Name System (DNS)**: Resolves names to IP addresses.
 * **Cloud DNS**: Google Cloud managed DNS offering. [<sup>:link:</sup>](https://cloud.google.com/dns/docs/overview/) 
 * **Internal DNS**: Used internally within a private network. 
 * **DNS Security Extensions (DNSSEC)**: Uses digital signature to secure DNS information. [<sup>:link:</sup>](https://cloud.google.com/dns/docs/dnssec)  
@@ -121,7 +119,7 @@ Connect with me on [**LinkedIn**](https://www.linkedin.com/in/ammett/)
 * **Cloud Router**: Google Cloud router that allows you to dynamically exchange routes between your VPC and on-prem using BGP. [<sup>:link:</sup>](https://cloud.google.com/network-connectivity/docs/router/concepts/overview)  
 * **Routing table**: A repository of all the routing information within a network. 
 * **Routing modes**: These are [static](https://en.wikipedia.org/wiki/Static_routing) or [dynamic](https://en.wikipedia.org/wiki/Dynamic_routing). 
-* **Static routing**: These routes  are fixed an don’t update. They usually have to be manually adjusted.
+* **Static routing**: These routes are fixed and don’t update. They usually have to be manually adjusted.
 * **Dynamic routing**: These routes update  to reflect current state. 
 * **Route summarization**: Used to reduce the number of route advertised to neighbours. See example. [<sup>:link:</sup>](https://www.ciscopress.com/articles/article.asp?p=2995352)  
 * **next-hop**: The address of the next router in the transit route of a packet. 
@@ -141,7 +139,7 @@ Connect with me on [**LinkedIn**](https://www.linkedin.com/in/ammett/)
 * **Optical switch circuit**: Maps optical input to output ports to form a connection. 
 * **Wave division multiplexing**: WDM technology allows you to combine multiple optical signal onto a single optical fiber. 
 * **Clos topology**: A non blocking, multistage switching network, used in  data center switching fabrics. 
-* **Merchant switch silicon**: Chip made by 3Ps that are sold to any consumers to design a product based on it. 
+* **Merchant switch silicon**: Chips made by third-party vendors that are sold to customers for use in their network products.
 * **Data Center fabric**: This is a Data Center design comprised of leaf and spine switches that allows low latency and scalable data center operations.  
 * **Top of Rack switches**: These switch are placed in the same rack as other equipment to connect all equipment in the rack and to connect to other TOR switches in the Data Center. 
 * **OpenFlow**: OpenFlow is a communications protocol that allows network controllers to directly program the network forwarding plane.  
@@ -183,7 +181,7 @@ Connect with me on [**LinkedIn**](https://www.linkedin.com/in/ammett/)
 * **TCP proxy**: Global load balancer for TCP traffic. [<sup>:link:</sup>](https://cloud.google.com/load-balancing/docs/tcp) 
 * **Network LB**: Regional LB used to load balance TCP traffic (available internally and externally).  [<sup>:link:</sup>](https://cloud.google.com/load-balancing/docs/network)
 * **Internal LB**: Regional LB used with a VPC.  [<sup>:link:</sup>](https://cloud.google.com/load-balancing/docs/internal)
-* **Network Endpoint Group (NEG)**: Network Endpoint Group are used to attach a backend pool to a load balancing service in Google Kubernets Engine (GKE).  [<sup>:link:</sup>](https://cloud.google.com/load-balancing/docs/negs)
+* **Network Endpoint Group (NEG)**: Network Endpoint Groups are used to attach a backend pool to a load balancing service in Google Kubernetes Engine (GKE). [<sup>:link:</sup>](https://cloud.google.com/load-balancing/docs/negs)
 * **Ingress**: Allows HTTP(S) traffic connections to a Kubernetes cluster. [<sup>:link:</sup>](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 * **Content Delivery Network (CDN)**: Caches content at a distribution endpoint closest to customer.
 
@@ -217,8 +215,8 @@ Connect with me on [**LinkedIn**](https://www.linkedin.com/in/ammett/)
 - 4 - If #3 has no info, system queries local DNS
 - 5 - If #4 has no info, query is sent to Service Provider (SP) DNS
 - 6 - If SP has no info, query sent to Root level DNS
-- 7 - Root level returns the Top level DNS
-- 8 - Top level DNs returns the Authoritative DNS who has the record  
+- 7 - Root level returns the Top-level DNS
+- 8 - Top-level DNS returns the Authoritative DNS, which has the record  
 - 9 - Authoritative DNS returns a DNS response with the IP address and DNS TTL information  
 - 10 - The system now has the IP address and initiates a TCP connection to the server
 - 11 - TCP three-way handshake takes place, TLS Secure authentication process takes place and secure connection is setup.  
